@@ -1,0 +1,9 @@
+{
+  "name": "dumdum-old-restored-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Restored engine for the original dumdum APK, backed by Audius and Openverse.",
+  "scripts": {
+    "start": "node local-server.js"
+  }
+}
